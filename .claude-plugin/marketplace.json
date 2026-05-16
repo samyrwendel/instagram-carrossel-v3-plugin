@@ -1,0 +1,28 @@
+{
+  "name": "samyrwendel-carrossel-marketplace",
+  "owner": {
+    "name": "Samyr Wendel",
+    "email": "samyrwendel@gmail.com",
+    "url": "https://github.com/samyrwendel"
+  },
+  "metadata": {
+    "description": "Marketplace pessoal do Samyr — plugins de carrossel Instagram e geração de imagem via Codex CLI.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "instagram-carrossel-v3",
+      "source": ".",
+      "description": "Carrossel Instagram (PNG 1080x1350) com briefing -> copy -> cores -> imagens IA (gpt-image-2 via Codex CLI) -> HTML -> Playwright -> legenda.",
+      "version": "3.0.0",
+      "category": "content-creation",
+      "tags": ["instagram", "carrossel", "carousel", "gpt-image-2", "social-media"],
+      "author": {
+        "name": "Samyr Wendel",
+        "email": "samyrwendel@gmail.com"
+      },
+      "homepage": "https://github.com/samyrwendel/instagram-carrossel-v3-plugin",
+      "license": "MIT"
+    }
+  ]
+}
