@@ -1,0 +1,22 @@
+{
+  "name": "instagram-carrossel-v3",
+  "version": "1.0.0",
+  "description": "Cria carrosséis Instagram (PNG 1080×1350) com geração nativa de imagens via GPT Image 2 + ChatGPT subscription. Inclui as duas skills integradas: instagram-carrossel-v3 (orquestra briefing → copy → design → export Playwright) e gpt-image-2 (gera as imagens via Codex CLI, custo zero por imagem).",
+  "author": {
+    "name": "Samyr Wendel",
+    "email": "samyrwendel@gmail.com"
+  },
+  "homepage": "https://github.com/samyrwendel/instagram-carrossel-v3",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "carrossel",
+    "carousel",
+    "ai-image-generation",
+    "gpt-image-2",
+    "chatgpt",
+    "codex-cli",
+    "content-creation",
+    "social-media"
+  ]
+}
